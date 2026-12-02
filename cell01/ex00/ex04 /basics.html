@@ -1,0 +1,58 @@
+cat << 'EOF' > basics.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basics</title>
+    <style>
+        body {
+            background-color: pink;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            color: white;
+            text-align: center;
+            font-size: 3em;
+        }
+        .shops {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-bottom: 30px;
+        }
+        .shop-item {
+            text-align: center;
+        }
+        .shop-item img {
+            height: 200px;
+            display: block;
+            margin-bottom: 10px;
+        }
+        footer {
+            text-align: right;
+            font-style: italic;
+            font-family: monospace;
+        }
+    </style>
+</head>
+<body>
+    <h1>★ Basics &amp; Shops! ★</h1>
+    <div class="shops">
+        <div class="shop-item">
+            <img src="ลิงก์รูปภาพร้านที่_1" alt="Shop 1">
+            <a href="https://www.amazon.com" target="_blank">Amazon</a>
+        </div>
+        <div class="shop-item">
+            <img src="ลิงก์รูปภาพร้านที่_2" alt="Shop 2">
+            <a href="https://www.ebay.com" target="_blank">eBay</a>
+        </div>
+    </div>
+    <hr>
+    <footer>
+        &copy; pawangto 2026
+    </footer>
+</body>
+</html>
+EOF
