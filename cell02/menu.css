@@ -1,0 +1,132 @@
+Bash
+cat << 'EOF' > menu.css
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 80px;
+    color: #2c3e50;
+}
+
+.container {
+    text-align: center;
+    width: 340px;
+}
+
+h1 {
+    font-size: 1.8rem;
+    color: #8e1537;
+    margin-bottom: 6px;
+    letter-spacing: 0.5px;
+}
+
+.subtitle {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 28px;
+}
+
+.sandwich-dropdown {
+    position: relative;
+    width: 100%;
+    border-radius: 16px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+.bread-top {
+    width: 100%;
+    padding: 18px 22px;
+    background: linear-gradient(to bottom, #e6a95c, #d48c36);
+    color: #fff;
+    font-size: 1.05rem;
+    font-weight: 700;
+    border: none;
+    border-radius: 16px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+    transition: border-radius 0.25s ease, background 0.25s ease;
+}
+
+.sandwich-dropdown:hover .bread-top {
+    border-radius: 16px 16px 4px 4px;
+    background: linear-gradient(to bottom, #df9c49, #c97f28);
+}
+
+.arrow {
+    font-size: 0.85rem;
+    transition: transform 0.3s ease;
+}
+
+.sandwich-dropdown:hover .arrow {
+    transform: rotate(180deg);
+}
+
+.ingredients {
+    list-style: none;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: max-height 0.4s ease, opacity 0.3s ease;
+    border-radius: 0 0 16px 16px;
+}
+
+.sandwich-dropdown:hover .ingredients {
+    max-height: 350px;
+    opacity: 1;
+}
+
+.ingredients li a {
+    display: block;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-align: left;
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.ingredients li a:hover {
+    transform: translateX(6px);
+    filter: brightness(0.96);
+}
+
+/* Layer Colors */
+.butter a {
+    background-color: #fff8dc;
+    color: #7a6314;
+}
+
+.ham a {
+    background-color: #f7a8b8;
+    color: #6b1d2f;
+}
+
+.cheese a {
+    background-color: #ffe066;
+    color: #6e5200;
+}
+
+.lettuce a {
+    background-color: #a3d977;
+    color: #254d0c;
+}
+
+.bread-bottom a {
+    background: linear-gradient(to top, #d48c36, #e6a95c);
+    color: #fff;
+    border-radius: 0 0 16px 16px;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+}
+EOF
