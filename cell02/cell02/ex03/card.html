@@ -1,0 +1,51 @@
+Bash
+cat << 'EOF' > card.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile Card</title>
+    <link rel="stylesheet" href="card.css">
+</head>
+<body>
+    <div class="card">
+        <h2 class="card-header">User Profile Card</h2>
+        <table class="profile-table">
+            <tr>
+                <td>
+                    <img src="https://api.dicebear.com/7.x/avataaars/png?seed=pawangto" alt="Profile Picture" class="avatar">
+                </td>
+            </tr>
+            <tr>
+                <td class="login">pawangto</td>
+            </tr>
+            <tr>
+                <td class="description">42 Bangkok Student</td>
+            </tr>
+            <tr>
+                <td class="campus">KMITL • Thailand</td>
+            </tr>
+            <tr>
+                <td class="socials">
+                    <a href="https://github.com/papinvich" target="_blank">
+                        <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub">
+                    </a>
+                    <a href="https://www.instagram.com" target="_blank">
+                        <img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="Instagram">
+                    </a>
+                    <a href="https://www.linkedin.com" target="_blank">
+                        <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn">
+                    </a>
+                </td>
+            </tr>
+            <tr>
+                <td class="btn-cell">
+                    <a href="mailto:pawangto@student.42bangkok.com" class="contact-btn">Contact</a>
+                </td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>
+EOF
