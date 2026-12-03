@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>42 Discovery Piscine - Team Resume</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="hero-home d-flex align-items-center text-white">
+    <div class="container text-center py-5">
+        <h1 class="display-4 fw-bold mb-3">Our Team Portfolio</h1>
+        <p class="lead mb-5 text-white-50">42 Bangkok Discovery Piscine — Web Development Rush</p>
+        <div class="row justify-content-center g-4">
+            <div class="col-md-5 col-lg-4">
+                <div class="card bg-dark text-white border-light h-100 shadow">
+                    <div class="card-body p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <h3 class="card-title fw-bold">pawangto</h3>
+                            <p class="card-text text-secondary">Engineering Student & Web Developer</p>
+                        </div>
+                        <a href="cv1.html" class="btn btn-outline-light mt-3 w-100">View Resume 1</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-5 col-lg-4">
+                <div class="card bg-dark text-white border-light h-100 shadow">
+                    <div class="card-body p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <h3 class="card-title fw-bold">kkrisorn</h3>
+                            <p class="card-text text-secondary">Frontend & UI Designer</p>
+                        </div>
+                        <a href="cv2.html" class="btn btn-outline-light mt-3 w-100">View Resume 2</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
