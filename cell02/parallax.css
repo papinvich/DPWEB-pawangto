@@ -1,0 +1,53 @@
+Bash
+cat << 'EOF' > parallax.css
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    height: 100%;
+    font-family: Arial, sans-serif;
+}
+
+.parallax {
+    min-height: 100vh;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bg-1 {
+    background-image: url("ลิงก์รูปภาพที่_1");
+}
+
+.bg-2 {
+    background-image: url("ลิงก์รูปภาพที่_2");
+}
+
+.caption {
+    background-color: rgba(0, 0, 0, 0.55);
+    color: white;
+    padding: 14px 24px;
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+.black-block {
+    background-color: black;
+    color: white;
+    min-height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 1.2rem;
+}
+EOF
